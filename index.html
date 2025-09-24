@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Engine Optimization using Trie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Search Engine Optimization using Trie</h1>
+            <div class="author-info">
+                <p>Roll No: CH.SC.U4CSE24141</p>
+                <p>Name: ROHITH SUBRAMANIAN NITHYADEVI</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="search-section">
+                <div class="search-container">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="form-control search-input" 
+                        placeholder="Enter prefix to search..."
+                        maxlength="50"
+                    >
+                    <button id="clearBtn" class="btn btn--secondary clear-btn">Clear</button>
+                </div>
+                
+                <div class="search-stats" id="searchStats"></div>
+            </div>
+
+            <div class="results-section">
+                <div id="resultsContainer" class="results-container">
+                    <div class="welcome-message">
+                        <h3>Welcome to the Trie Search Engine!</h3>
+                        <p>Start typing a prefix to see word suggestions with their frequencies.</p>
+                        <p class="feature-list">
+                            <span class="status status--info">Fast prefix-based search</span>
+                            <span class="status status--success">Case-insensitive</span>
+                            <span class="status status--warning">Frequency ranking</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="help-section">
+                <button id="helpToggle" class="btn btn--outline help-toggle">
+                    <span id="helpToggleText">Show Help</span>
+                </button>
+                
+                <div id="helpContent" class="help-content hidden">
+                    <div class="card">
+                        <div class="card__header">
+                            <h3>How to Use</h3>
+                        </div>
+                        <div class="card__body">
+                            <ul class="help-list">
+                                <li><strong>Enter a prefix:</strong> Type any letters (a-z) to search for words</li>
+                                <li><strong>Real-time results:</strong> Suggestions appear as you type</li>
+                                <li><strong>Frequency ranking:</strong> Results are sorted by word frequency (most common first)</li>
+                                <li><strong>Case insensitive:</strong> Works with both uppercase and lowercase input</li>
+                                <li><strong>Clear search:</strong> Use the Clear button to reset your search</li>
+                            </ul>
+                            
+                            <div class="examples">
+                                <h4>Example Searches:</h4>
+                                <div class="example-tags">
+                                    <button class="example-tag" data-example="app">app</button>
+                                    <button class="example-tag" data-example="comp">comp</button>
+                                    <button class="example-tag" data-example="search">search</button>
+                                    <button class="example-tag" data-example="data">data</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Implemented using JavaScript Trie Data Structure | Total Words: <span id="totalWords">0</span></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
